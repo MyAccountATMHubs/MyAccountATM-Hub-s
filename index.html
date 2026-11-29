@@ -19,6 +19,7 @@
     <link rel="dns-prefetch" href="https://server.arcgisonline.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap"></noscript>
+    <script>window.__IOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);if(window.__IOS)document.documentElement.classList.add("ios");</script>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <style type="text/tailwindcss">
         @theme {
@@ -86,6 +87,10 @@
         .stheme[data-theme-opt="dark"] .stheme-ico { color:#a5b4fc; }
         .stheme[data-theme-opt="light"] .stheme-ico { color:#f59e0b; }
         .stheme[aria-pressed="true"] { border-color:var(--brand-hi); box-shadow:0 0 0 3px rgba(69,140,75,.25); }
+        .spage-body { overscroll-behavior:contain; -webkit-overflow-scrolling:touch; }
+        html.ios .spage, html.ios .spage.open { will-change:auto; transition:opacity .18s ease, visibility 0s linear .18s; transform:none !important; }
+        html.ios .spage.open { transition:opacity .18s ease; }
+        html.ios #tabbar { -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); }
         /* slow-motion modals */
         @keyframes m-fade-in { from { opacity:0; } to { opacity:1; } }
         @keyframes m-sheet-in { from { transform:translateY(60px); opacity:0; } to { transform:none; opacity:1; } }
@@ -1313,7 +1318,7 @@
             const pg = $('bankinfo-page');
             pg.scrollTop = 0; pg.querySelector('.spage-body').scrollTop = 0;
             pg.classList.add('open'); pg.setAttribute('aria-hidden', 'false');
-            try { history.pushState({ settings: 1, bankinfo: 1 }, ''); } catch (e) {}
+            if (!window.__IOS) { try { history.pushState({ settings: 1, bankinfo: 1 }, ''); } catch (e) {} }
         }
         function hideBankInfo() {
             if (!bankInfoOpen) return;
@@ -1333,15 +1338,14 @@
             updateSettingsUI();
             const pg = $('settings-page');
             pg.classList.add('open'); pg.setAttribute('aria-hidden', 'false');
-            document.body.style.overflow = 'hidden';
-            try { history.pushState({ settings: 1 }, ''); } catch (e) {}
+            if (!window.__IOS) { document.body.style.overflow = 'hidden'; try { history.pushState({ settings: 1 }, ''); } catch (e) {} }
         }
         function hideSettings() {
             if (!settingsOpen) return;
             settingsOpen = false;
             const pg = $('settings-page');
             pg.classList.remove('open'); pg.setAttribute('aria-hidden', 'true');
-            document.body.style.overflow = '';
+            if (!window.__IOS) document.body.style.overflow = '';
         }
         function closeSettings() {
             if (!settingsOpen) return;
@@ -2088,7 +2092,7 @@ el.addEventListener('click',function(){var now=Date.now();n=(now-t<1500)?n+1:1;t
 <script>
 /* no zoom: iOS ignores user-scalable on some versions, so block pinch gestures too */
 ['gesturestart','gesturechange','gestureend'].forEach(function (ev) { document.addEventListener(ev, function (e) { e.preventDefault(); }, { passive: false }); });
-document.addEventListener('touchmove', function (e) { if (e.touches && e.touches.length > 1) e.preventDefault(); }, { passive: false });
+if (!window.__IOS) document.addEventListener('touchmove', function (e) { if (e.touches && e.touches.length > 1) e.preventDefault(); }, { passive: false });
 /* no sideways drag: the page must never slide left/right (rubber-band). Map and form fields keep their own gestures. */
 (function () {
   var sx = 0, sy = 0, axis = '', free = false;
@@ -2097,7 +2101,7 @@ document.addEventListener('touchmove', function (e) { if (e.touches && e.touches
     sx = e.touches[0].clientX; sy = e.touches[0].clientY; axis = '';
     free = !!(e.target && e.target.closest && e.target.closest('#map, input, textarea, select, [contenteditable="true"]'));
   }, { passive: true });
-  document.addEventListener('touchmove', function (e) {
+  if (!window.__IOS) document.addEventListener('touchmove', function (e) {
     if (free || axis === 'multi' || e.touches.length !== 1) return;
     if (!axis) {
       var dx = Math.abs(e.touches[0].clientX - sx), dy = Math.abs(e.touches[0].clientY - sy);
