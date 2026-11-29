@@ -56,11 +56,11 @@
         #loc-off-btn.sel { background:#b45309 !important; color:#fff !important; border-color:#f59e0b !important; box-shadow:0 0 0 3px rgba(245,158,11,.28); }
         #bank-btn.bank-on, #gov-btn.bank-on { background:var(--brand) !important; color:#fff !important; border-color:var(--brand-hi) !important; }
         /* settings page */
-        .spage { position:fixed; inset:0; z-index:1200; background:var(--bg); color:var(--text); display:flex; flex-direction:column; transform:translateX(24px); opacity:0; visibility:hidden; transition:transform .55s cubic-bezier(.22,.8,.3,1), opacity .5s ease, visibility 0s linear .55s; }
+        .spage { position:fixed; inset:0; z-index:1200; background:var(--bg); color:var(--text); display:flex; flex-direction:column; transform:translateX(24px); opacity:0; visibility:hidden; transition:transform .26s cubic-bezier(.22,.8,.3,1), opacity .22s ease, visibility 0s linear .26s; will-change:transform,opacity; }
         html[dir="rtl"] .spage:not(.open) { transform:translateX(-24px); }
         .spage, .spage * { box-sizing:border-box; }
         .sgroup-ico svg, .stheme-ico svg { width:1em; height:1em; }
-        .spage.open { transform:none; opacity:1; visibility:visible; transition:transform .55s cubic-bezier(.22,.8,.3,1), opacity .5s ease; }
+        .spage.open { transform:none; opacity:1; visibility:visible; transition:transform .26s cubic-bezier(.22,.8,.3,1), opacity .22s ease; }
         .spage-bar { display:flex; align-items:center; gap:.75rem; padding:max(.75rem,env(safe-area-inset-top)) 1rem .75rem; border-bottom:1px solid var(--line); background:var(--card); }
         .spage-back { width:40px; height:40px; border-radius:12px; border:1px solid var(--line); background:transparent; color:var(--text); display:flex; align-items:center; justify-content:center; flex:0 0 auto; }
         .spage-back svg { width:22px; height:22px; }
@@ -1323,7 +1323,7 @@
         }
         function closeBankInfo() {
             if (!bankInfoOpen) return;
-            if (history.state && history.state.bankinfo) { history.back(); } else { hideBankInfo(); }
+            hideBankInfo(); if (history.state && history.state.bankinfo) { try { history.back(); } catch (e) {} }
         }
 
         let settingsOpen = false;
@@ -1345,7 +1345,7 @@
         }
         function closeSettings() {
             if (!settingsOpen) return;
-            if (history.state && history.state.settings) { history.back(); } else { hideSettings(); }
+            hideSettings(); if (history.state && history.state.settings) { try { history.back(); } catch (e) {} }
         }
         window.addEventListener('popstate', () => {
             const st = history.state || {};
@@ -2070,8 +2070,8 @@ el.addEventListener('click',function(){var now=Date.now();n=(now-t<1500)?n+1:1;t
             try{
                 if(k==='set'){ if(!settingsOpen)openSettings(); else { try{ if(bankInfoOpen)closeBankInfo(); }catch(e){} } }
                 else{
-                    if(settingsOpen){ var hs=history.state||{}; if(hs.settings){ try{ history.go(hs.bankinfo?-2:-1); }catch(e){ try{hideBankInfo();}catch(_){} hideSettings(); } } else { try{hideBankInfo();}catch(_){} hideSettings(); } }
-                    if(k==='map')setView('map'); else{ setView('list'); window.scrollTo({top:0,behavior:'smooth'}); }
+                    if(settingsOpen){ var hs=history.state||{}; try{hideBankInfo();}catch(_){} hideSettings(); if(hs.settings){ try{ history.go(hs.bankinfo?-2:-1); }catch(e){} } }
+                    if(k==='map')setView('map'); else{ setView('list'); window.scrollTo(0,0); }
                 }
             }catch(e){}
             active();
