@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr" id="html-root">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
     <meta name="theme-color" id="theme-meta" content="#1e1d1f">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -139,7 +139,7 @@
         .btn-primary:hover { background:var(--brand-hi); } .btn-primary:active { transform:scale(.98); }
 
         /* ===== 3D hubs ===== */
-        html { overflow-x:hidden; overscroll-behavior-x:none; } body { overflow-x:clip; } #hubs-container { touch-action:pan-y; }
+        html { overflow-x:hidden; overscroll-behavior-x:none; touch-action:pan-y; } body { overflow-x:clip; touch-action:pan-y; } #hubs-container { touch-action:pan-y; }
         .hub-card { position:relative; display:grid; grid-template-columns:62px 1fr; gap:.9rem; padding:1rem; border-radius:18px; border:1px solid var(--line); background:linear-gradient(150deg,color-mix(in srgb,var(--card) 88%,#fff),var(--card) 45%,color-mix(in srgb,var(--card) 86%,#000)); box-shadow:inset 0 1px 0 rgba(255,255,255,.1),inset 0 -2px 0 rgba(0,0,0,.22),0 5px 0 color-mix(in srgb,var(--card) 62%,#000),0 16px 24px -8px rgba(0,0,0,.65); }
         html[data-theme="light"] .hub-card { box-shadow:inset 0 1px 0 #fff,inset 0 -2px 0 rgba(0,0,0,.05),0 5px 0 #d6d2ce,0 16px 24px -10px rgba(40,30,20,.28); }
         .hub-card::before { display:none; content:''; position:absolute; inset:0; border-radius:inherit; pointer-events:none; background:radial-gradient(120% 90% at var(--mx,18%) 0,rgba(255,255,255,.1),transparent 55%); }
@@ -2082,5 +2082,10 @@ el.addEventListener('click',function(){var now=Date.now();n=(now-t<1500)?n+1:1;t
         labels();active();
     })();
     </script>
+<script>
+/* no zoom: iOS ignores user-scalable on some versions, so block pinch gestures too */
+['gesturestart','gesturechange','gestureend'].forEach(function (ev) { document.addEventListener(ev, function (e) { e.preventDefault(); }, { passive: false }); });
+document.addEventListener('touchmove', function (e) { if (e.touches && e.touches.length > 1) e.preventDefault(); }, { passive: false });
+</script>
 </body>
 </html>
