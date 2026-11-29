@@ -18,6 +18,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="dns-prefetch" href="https://server.arcgisonline.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap"></noscript>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <style type="text/tailwindcss">
         @theme {
@@ -597,7 +598,7 @@
             }
         };
 
-        // ===== Hubs data (320 hubs from ATM_Hubs.xlsx) =====
+        // ===== Hubs data (310 hubs from ATM_Hubs.xlsx) =====
         let hubsData = [
             {"id": 1, "name": "Faculty of Pharmacy", "gov": "Erbil", "city": "Erbil", "loc": "City Center", "atm": 2, "status": "Active", "lat": 36.1913853, "lon": 44.0411394, "link": "https://maps.app.goo.gl/t7Cs1JJDuu2E2b42A?g_st=ic", "banks": ["NBI", "CIB"]},
             {"id": 2, "name": "Rizgary Hospital", "gov": "Erbil", "city": "Erbil", "loc": "City Center", "atm": 3, "status": "Active", "lat": 36.1926958, "lon": 44.036573, "link": "https://maps.app.goo.gl/oXxyqiGcpLve6ooYA?g_st=ic", "banks": ["NBI", "RT", "CIB"]},
@@ -614,7 +615,7 @@
             {"id": 13, "name": "Khabat", "gov": "Erbil", "city": "Khabat", "loc": "Remote", "atm": 3, "status": "Active", "lat": 36.268443, "lon": 43.662053, "link": "https://maps.app.goo.gl/BhrMFj2MKWPRRtZ49?g_st=ic", "banks": ["RT", "CIB", "CIB"]},
             {"id": 14, "name": "Shirin - 1", "gov": "Erbil", "city": "Erbil", "loc": "City Center", "atm": 3, "status": "Active", "lat": 36.186225, "lon": 43.996817, "link": "https://maps.app.goo.gl/Gn82vWaiUYUCsCuS6?g_st=ic", "banks": ["RT", "CIB", "CIB"]},
             {"id": 15, "name": "Shirin - 2", "gov": "Erbil", "city": "Erbil", "loc": "City Center", "atm": 2, "status": "Active", "lat": 36.189603, "lon": 43.993261, "link": "https://maps.app.goo.gl/FDeuRag2m5Zma99r8?g_st=ic", "banks": ["CIB", "CIB"]},
-            {"id": 16, "name": "Sarwwaran - 1", "gov": "Erbil", "city": "Erbil", "loc": "City Center", "atm": 2, "status": "Active", "lat": 36.178089, "lon": 44.011076, "link": "https://maps.app.goo.gl/hsytvzEfzJLEcZ8o6?g_st=ic", "banks": ["NBI", "CIB"]},
+            {"id": 16, "name": "Sarwaran - 1", "gov": "Erbil", "city": "Erbil", "loc": "City Center", "atm": 2, "status": "Active", "lat": 36.178089, "lon": 44.011076, "link": "https://maps.app.goo.gl/hsytvzEfzJLEcZ8o6?g_st=ic", "banks": ["NBI", "CIB"]},
             {"id": 17, "name": "Sarwaran - 2", "gov": "Erbil", "city": "Erbil", "loc": "City Center", "atm": 3, "status": "Active", "lat": 36.179463, "lon": 44.008215, "link": "https://maps.app.goo.gl/bK81kRweKeWPQLKo9?g_st=ic", "banks": ["RT", "CIB", "CIB"]},
             {"id": 18, "name": "Qalat - 1", "gov": "Erbil", "city": "Erbil", "loc": "City Center", "atm": 3, "status": "Active", "lat": 36.172011, "lon": 43.980704, "link": "https://maps.app.goo.gl/DTqETpe43jLXde3u6?g_st=ic", "banks": ["BBAC", "RT", "CIB"]},
             {"id": 19, "name": "Qalat - 2", "gov": "Erbil", "city": "Erbil", "loc": "City Center", "atm": 3, "status": "Active", "lat": 36.162326, "lon": 43.968797, "link": "https://maps.app.goo.gl/K3bGP6SavHXh6wQq6?g_st=ic", "banks": ["RT", "CIB", "CIB"]},
@@ -756,9 +757,9 @@
             {"id": 155, "name": "Tuyimalik", "gov": "Suli", "city": "Suly", "loc": "City Center", "atm": 2, "status": "Active", "lat": 35.57268, "lon": 45.45686, "link": "https://www.google.com/maps?q=35.57268,45.45686", "banks": ["TBI", "IIB"]},
             {"id": 156, "name": "Zanko – Slemani", "gov": "Suli", "city": "Suly", "loc": "City Center", "atm": 2, "status": "Active", "lat": 35.56804, "lon": 45.43902, "link": "https://www.google.com/maps?q=35.56804,45.43902", "banks": ["TBI", "RT"]},
             {"id": 157, "name": "Suleymani", "gov": "Suli", "city": "Suly", "loc": "City Center", "atm": 3, "status": "Active", "lat": 35.58064, "lon": 45.4013778, "link": "https://maps.app.goo.gl/TjVsfWVNBwN2ReDG7?g_st=ic", "banks": ["NBI", "TBI", "RT"]},
-            {"id": 158, "name": "Suleymani", "gov": "Suli", "city": "Sulymani", "loc": "City Center", "atm": 3, "status": "Active", "lat": 35.5563502, "lon": 45.433672, "link": "https://maps.app.goo.gl/jkuyYW7dsRr3X3HD8?g_st=ic", "banks": ["TBI", "NBI", "RT"]},
+            {"id": 158, "name": "Suleymani", "gov": "Suli", "city": "Suly", "loc": "City Center", "atm": 3, "status": "Active", "lat": 35.5563502, "lon": 45.433672, "link": "https://maps.app.goo.gl/jkuyYW7dsRr3X3HD8?g_st=ic", "banks": ["TBI", "NBI", "RT"]},
             {"id": 159, "name": "Suleymani", "gov": "Suli", "city": "Suly", "loc": "City Center", "atm": 3, "status": "Active", "lat": 35.56598, "lon": 45.39639, "link": "https://goo.gl/maps/K9XPBmKmQNhMSFCy6?g_st=aw", "banks": ["NBI", "TBI", "RT"]},
-            {"id": 160, "name": "Suleymani", "gov": "Suli", "city": "Sulymani", "loc": "City Center", "atm": 2, "status": "Active", "lat": 35.53659, "lon": 45.46698, "link": "https://www.google.com/maps?q=35.53659,45.46698", "banks": ["TBI", "RT"]},
+            {"id": 160, "name": "Suleymani", "gov": "Suli", "city": "Suly", "loc": "City Center", "atm": 2, "status": "Active", "lat": 35.53659, "lon": 45.46698, "link": "https://www.google.com/maps?q=35.53659,45.46698", "banks": ["TBI", "RT"]},
             {"id": 161, "name": "Suleymani", "gov": "Suli", "city": "Suly", "loc": "City Center", "atm": 3, "status": "Active", "lat": 35.55362, "lon": 45.36391, "link": "https://www.google.com/maps?q=35.55362,45.36391", "banks": ["NBI", "TBI", "RT"]},
             {"id": 162, "name": "Charmo", "gov": "Suli", "city": "Charmo", "loc": "Remote", "atm": 2, "status": "Active", "lat": 35.53242, "lon": 44.83336, "link": "https://www.google.com/maps?q=35.532421,44.833359", "banks": ["NBI", "RT"]},
             {"id": 163, "name": "Chamchamal", "gov": "Suli", "city": "Chamchamal", "loc": "Remote", "atm": 1, "status": "Active", "lat": 35.53381, "lon": 44.83297, "link": "https://www.google.com/maps?q=35.533811,44.832968", "banks": ["RT"]},
@@ -814,7 +815,7 @@
             {"id": 220, "name": "Bekhal 4", "gov": "Erbil", "city": "Bekhal", "loc": "Remote", "atm": 2, "status": "Active", "lat": 36.1468291, "lon": 44.0603102, "link": "https://maps.app.goo.gl/Y3mi1dVCJd3munXY7?g_st=ic", "banks": ["NBI", "CIB"]},
             {"id": 221, "name": "Hawlery Nwe", "gov": "Erbil", "city": "Erbil", "loc": "City Center", "atm": 2, "status": "Deployed", "lat": 36.2234909, "lon": 44.0707537, "link": "https://maps.app.goo.gl/kxLtDKvmeTppNGEi7?g_st=ic", "banks": ["IIB", "NBI"]},
             {"id": 222, "name": "Ainkawa 2", "gov": "Erbil", "city": "Erbil", "loc": "City Center", "atm": 2, "status": "Active", "lat": 36.229166, "lon": 43.9895964, "link": "https://maps.app.goo.gl/NCQM12zcqvenKSKu8?g_st=ic", "banks": ["RT", "CIB"]},
-            {"id": 223, "name": "Bnasllawa 1", "gov": "Erbil", "city": "Bnasllawa", "loc": "Remote", "atm": 3, "status": "Active", "lat": 36.1586532, "lon": 44.1030918, "link": "https://maps.app.goo.gl/M96FYCqYsn6ds1yMA?g_st=ic", "banks": ["IIB", "NBI", "CIB"]},
+            {"id": 223, "name": "Bnasllawa 1", "gov": "Erbil", "city": "Banasllawa", "loc": "Remote", "atm": 3, "status": "Active", "lat": 36.1586532, "lon": 44.1030918, "link": "https://maps.app.goo.gl/M96FYCqYsn6ds1yMA?g_st=ic", "banks": ["IIB", "NBI", "CIB"]},
             {"id": 224, "name": "Newroz 1", "gov": "Erbil", "city": "City Center", "loc": "City Center", "atm": 2, "status": "Active", "lat": 36.18852, "lon": 43.96293, "link": "https://www.google.com/maps?q=36.18852,43.96293", "banks": ["IIB", "RT"]},
             {"id": 225, "name": "Newroz 2", "gov": "Erbil", "city": "City Center", "loc": "City Center", "atm": 2, "status": "Active", "lat": 36.1591397, "lon": 43.9773005, "link": "https://maps.app.goo.gl/9DY9hxAyC5xLjVB67?g_st=ic", "banks": ["NBI", "RT"]},
             {"id": 226, "name": "Shirin 1", "gov": "Erbil", "city": "City Center", "loc": "City Center", "atm": 2, "status": "Active", "lat": 36.1818142, "lon": 44.0074975, "link": "https://maps.app.goo.gl/kWC3SYz6wLUkK65B9?g_st=ic", "banks": ["IIB", "NBI"]},
@@ -838,7 +839,7 @@
             {"id": 244, "name": "Gullan 1", "gov": "Erbil", "city": "Khabat", "loc": "Remote", "atm": 2, "status": "Active", "lat": 36.27453, "lon": 43.67581, "link": "https://www.google.com/maps?q=36.27453,43.67581", "banks": ["IIB", "NBI"]},
             {"id": 245, "name": "Bawaji 1", "gov": "Erbil", "city": "Koye", "loc": "Remote", "atm": 3, "status": "Active", "lat": 36.0758338, "lon": 44.6372007, "link": "https://goo.gl/maps/jukewEuHW5kaN3GR8?g_st=aw", "banks": ["IIB", "NBI", "RT"]},
             {"id": 246, "name": "Sarwaran 1", "gov": "Erbil", "city": "City Center", "loc": "City Center", "atm": 2, "status": "Active", "lat": 36.1734384, "lon": 44.0013207, "link": "https://maps.app.goo.gl/zNpgs23Jxn5o2ixH8?g_st=ic", "banks": ["IIB", "NBI"]},
-            {"id": 247, "name": "Pirzin", "gov": "Erbil", "city": "Bnasllawa", "loc": "Remote", "atm": 2, "status": "Deployed", "lat": 36.26807, "lon": 44.075481, "link": "https://maps.app.goo.gl/KvvNdfCdAgJdUPPS6?g_st=ic", "banks": ["IIB", "NBI"]},
+            {"id": 247, "name": "Pirzin", "gov": "Erbil", "city": "Banasllawa", "loc": "Remote", "atm": 2, "status": "Deployed", "lat": 36.26807, "lon": 44.075481, "link": "https://maps.app.goo.gl/KvvNdfCdAgJdUPPS6?g_st=ic", "banks": ["IIB", "NBI"]},
             {"id": 248, "name": "Sarwaran 3", "gov": "Erbil", "city": "Makhmur", "loc": "Remote", "atm": 2, "status": "Active", "lat": 36.1625395, "lon": 43.9948951, "link": "https://maps.app.goo.gl/xNXyHnFHW8TegbWWA?g_st=ic", "banks": ["IIB", "NBI"]},
             {"id": 249, "name": "Dwin 1", "gov": "Erbil", "city": "City Center", "loc": "City Center", "atm": 3, "status": "Active", "lat": 36.21363, "lon": 43.97754, "link": "https://www.google.com/maps?q=36.21363,43.97754", "banks": ["IIB", "NBI", "RT"]},
             {"id": 250, "name": "Dwin 2", "gov": "Erbil", "city": "City Center", "loc": "City Center", "atm": 3, "status": "Active", "lat": 36.20519, "lon": 44.04377, "link": "https://www.google.com/maps?q=36.20519,44.04377", "banks": ["IIB", "NBI", "CIB"]},
@@ -857,8 +858,8 @@
             {"id": 263, "name": "Matin 2", "gov": "Duhok", "city": "City Center", "loc": "City Center", "atm": 2, "status": "Active", "lat": 36.87592, "lon": 42.93548, "link": "https://www.google.com/maps?q=36.87592,42.93548", "banks": ["IIB", "NBI"]},
             {"id": 264, "name": "Sarhldan 1", "gov": "Duhok", "city": "City Center", "loc": "City Center", "atm": 2, "status": "Active", "lat": 36.84604, "lon": 43.06088, "link": "https://www.google.com/maps?q=36.84604,43.06088", "banks": ["IIB", "RT"]},
             {"id": 265, "name": "Sarhldan 2", "gov": "Duhok", "city": "City Center", "loc": "City Center", "atm": 2, "status": "Active", "lat": 36.84731, "lon": 43.03566, "link": "https://www.google.com/maps?q=36.84731,43.03566", "banks": ["NBI", "CIB"]},
-            {"id": 266, "name": "Semel 1", "gov": "Duhok", "city": "Semel", "loc": "Remote", "atm": 2, "status": "Active", "lat": 36.85203, "lon": 42.85039, "link": "https://maps.app.goo.gl/2THS5ctd9BLVGDwL7", "banks": ["NBI", "RT"]},
-            {"id": 267, "name": "Semel 2", "gov": "Duhok", "city": "Semel", "loc": "Remote", "atm": 2, "status": "Active", "lat": 36.86615, "lon": 42.83481, "link": "https://www.google.com/maps?q=36.86615,42.83481", "banks": ["IIB", "CIB"]},
+            {"id": 266, "name": "Semel 1", "gov": "Duhok", "city": "Simele", "loc": "Remote", "atm": 2, "status": "Active", "lat": 36.85203, "lon": 42.85039, "link": "https://maps.app.goo.gl/2THS5ctd9BLVGDwL7", "banks": ["NBI", "RT"]},
+            {"id": 267, "name": "Semel 2", "gov": "Duhok", "city": "Simele", "loc": "Remote", "atm": 2, "status": "Active", "lat": 36.86615, "lon": 42.83481, "link": "https://www.google.com/maps?q=36.86615,42.83481", "banks": ["IIB", "CIB"]},
             {"id": 268, "name": "Shekhan 1", "gov": "Duhok", "city": "Shekhan", "loc": "Remote", "atm": 2, "status": "Active", "lat": 36.6735278, "lon": 43.33375, "link": "https://maps.app.goo.gl/9DbtY9aXCu6SUjTA9", "banks": ["IIB", "CIB"]},
             {"id": 269, "name": "Chamchamal 1", "gov": "Suli", "city": "Chamchamal", "loc": "Remote", "atm": 2, "status": "Active", "lat": 35.541412, "lon": 44.847397, "link": "https://maps.app.goo.gl/82uXXiMmn1yzEaAp9", "banks": ["IIB", "RT"]},
             {"id": 270, "name": "Chamchamal 2", "gov": "Suli", "city": "Chamchamal", "loc": "Remote", "atm": 2, "status": "Active", "lat": 35.533066, "lon": 44.847286, "link": "https://maps.app.goo.gl/ZvschFbA5kUpZz3P9", "banks": ["IIB", "NBI"]},
@@ -905,9 +906,9 @@
             {"id": 313, "name": "Tuyimalik 2", "gov": "Suli", "city": "Suly", "loc": "City Center", "atm": 2, "status": "Active", "lat": 35.5631218, "lon": 45.4632068, "link": "https://maps.app.goo.gl/k5x2E9ccGvDX3NNQA?g_st=ic", "banks": ["NBI", "RT"]},
             {"id": 314, "name": "Tuyimalik 3", "gov": "Suli", "city": "Suly", "loc": "City Center", "atm": 2, "status": "Active", "lat": 35.541762, "lon": 45.465172, "link": "https://maps.app.goo.gl/6jbg5KKWDRoVM51x5", "banks": ["NBI", "RT"]},
             {"id": 315, "name": "Tuyimalik 4", "gov": "Suli", "city": "Suly", "loc": "City Center", "atm": 2, "status": "Active", "lat": 35.5655657, "lon": 45.4549094, "link": "https://maps.app.goo.gl/9Ceo4D9GhCekmXFWA?g_st=ic", "banks": ["IIB", "NBI"]},
-            {"id": 317, "name": "Agricutural bank of Rapareen 2", "gov": "Suli", "city": "Ranya", "loc": "Remote", "atm": 2, "status": "Active", "lat": 36.2399431, "lon": 44.7927152, "link": "https://maps.app.goo.gl/1GRXcbg94RR84hPq9?g_st=ic", "banks": ["IIB", "NBI"]},
+            {"id": 317, "name": "Agricultural bank of Rapareen 2", "gov": "Suli", "city": "Ranya", "loc": "Remote", "atm": 2, "status": "Active", "lat": 36.2399431, "lon": 44.7927152, "link": "https://maps.app.goo.gl/1GRXcbg94RR84hPq9?g_st=ic", "banks": ["IIB", "NBI"]},
             {"id": 318, "name": "Kfri 1", "gov": "Suli", "city": "Kfri", "loc": "Remote", "atm": 3, "status": "Active", "lat": 34.6948197, "lon": 44.9573509, "link": "https://maps.app.goo.gl/6QRMWJ4YiNiBnf9W6?g_st=ic", "banks": ["IIB", "NBI", "RT"]},
-            {"id": 319, "name": "Suleymani", "gov": "Suli", "city": "Suleymani", "loc": "City Center", "atm": 2, "status": "Active", "lat": 35.587958, "lon": 45.354203, "link": "https://maps.app.goo.gl/4XgLFEUzePKN4ZiB9", "banks": ["NBI", "RT"]},
+            {"id": 319, "name": "Suleymani", "gov": "Suli", "city": "Suly", "loc": "City Center", "atm": 2, "status": "Active", "lat": 35.587958, "lon": 45.354203, "link": "https://maps.app.goo.gl/4XgLFEUzePKN4ZiB9", "banks": ["NBI", "RT"]},
             {"id": 320, "name": "Baghi Shar", "gov": "Erbil", "city": "Erbil", "loc": "City Center", "atm": 3, "status": "Active", "lat": 36.188693, "lon": 44.012131, "link": "https://maps.app.goo.gl/7F44uXj2dGMgMDAL6?g_st=awb", "banks": ["IIB", "IIB", "CIB"]}
         ];
 
@@ -1008,8 +1009,9 @@
             root.dir = rtl ? 'rtl' : 'ltr';
             document.title = t.title;
             $('app-title').textContent = t.appTitle;
-            renderBankInfo(); $('settings-title').textContent = t.settings; $('settings-page').querySelector('.spage-back').setAttribute('aria-label', t.settings);
-            $('search-input').placeholder = t.searchPlaceholder;
+            renderBankInfo(); $('settings-title').textContent = t.settings; document.querySelectorAll('.spage-back').forEach((b) => b.setAttribute('aria-label', ({ en: 'Back', ku: 'گەڕانەوە', bd: 'ڤەگەڕیان', ar: 'رجوع' })[currentLang] || 'Back'));
+            document.querySelectorAll('#gov-modal button[aria-label], #bank-modal button[aria-label]').forEach((b) => b.setAttribute('aria-label', X().close));
+            $('search-input').placeholder = t.searchPlaceholder; $('search-input').setAttribute('aria-label', t.searchPlaceholder);
             $('install-text').textContent = t.install;
             $('tab-list').textContent = t.listTab; $('tab-map').textContent = t.mapTab;
             renderGovList(); updateGovUI(); renderBankList(); updateBankUI(); $('bank-btn').textContent = t.banksTitle; { const wl = $('web-label'); if (wl) wl.textContent = t.webTitle; }
@@ -1130,7 +1132,7 @@
         let _fdt = 0;
         function filterHubsDebounced() { clearTimeout(_fdt); _fdt = setTimeout(filterHubs, 120); }
         function filterHubs() {
-            const q = $('search-input').value.trim().toLowerCase();
+            const q = $('search-input').value.trim().toLowerCase().replace(/[\u0660-\u0669]/g, (d) => d.charCodeAt(0) - 0x660).replace(/[\u06F0-\u06F9]/g, (d) => d.charCodeAt(0) - 0x6F0);
             const gov = selectedGov;
             let list = hubsData.filter(h => {
                 if (gov && h.gov !== gov) return false;
@@ -1293,14 +1295,14 @@
             const t = T();
             $('bankinfo-title').textContent = t.bankInfo;
             $('set-bank-label').textContent = t.bankInfo;
-            const link = (icon, href, text, label, ext) => `<a class="binfo-row" href="${escHtml(href)}"${ext ? ' target="_blank" rel="noopener noreferrer"' : ''}><span class="binfo-ico">${icon}</span><span class="binfo-txt">${label ? `<small>${escHtml(label)}</small>` : ''}<span class="binfo-val">${escHtml(text)}</span></span></a>`;
+            const link = (icon, href, text, label, ext) => `<a class="binfo-row" href="${escHtml(unEsc(href))}"${ext ? ' target="_blank" rel="noopener noreferrer"' : ''}><span class="binfo-ico">${icon}</span><span class="binfo-txt">${label ? `<small>${escHtml(label)}</small>` : ''}<span class="binfo-val">${escHtml(unEsc(text))}</span></span></a>`;
             $('bankinfo-list').innerHTML = BANK_INFO.map((b) => {
                 const rows = [];
                 (b.phones || []).forEach((p) => rows.push(link(BI_ICON.phone, 'tel:' + p.h, p.t, '')));
                 (b.emails || []).forEach((e) => rows.push(link(BI_ICON.mail, 'mailto:' + e, e, '')));
                 const lg = BANK_LOGOS[b.code];
-                const logo = lg ? `<div class="binfo-logo"${lg.bg ? ` style="background:${lg.bg}"` : ''}><img src="${lg.src}" alt="${escHtml(bankName(b.code))}" style="height:${lg.h}px"></div>` : '';
-                return `<section class="binfo">${logo}<div class="binfo-head"><span class="binfo-name">${escHtml(bankName(b.code))}</span><span class="binfo-code">${escHtml(b.code)}</span></div>${rows.join('')}<a class="binfo-map" href="${escHtml(b.map)}" target="_blank" rel="noopener noreferrer">${BI_ICON.nav}<span>${escHtml(t.mainLoc)}</span></a></section>`;
+                const logo = lg ? `<div class="binfo-logo"${lg.bg ? ` style="background:${lg.bg}"` : ''}><img src="${lg.src}" alt="${escHtml(unEsc(bankName(b.code)))}" style="height:${lg.h}px"></div>` : '';
+                return `<section class="binfo">${logo}<div class="binfo-head"><span class="binfo-name">${escHtml(unEsc(bankName(b.code)))}</span><span class="binfo-code">${escHtml(b.code)}</span></div>${rows.join('')}<a class="binfo-map" href="${escHtml(unEsc(b.map))}" target="_blank" rel="noopener noreferrer">${BI_ICON.nav}<span>${escHtml(t.mainLoc)}</span></a></section>`;
             }).join('');
         }
         let bankInfoOpen = false;
@@ -1359,6 +1361,7 @@
             const t = T();
             const ku = isRtl();
             const box = $('hubs-container');
+            if (window.__moreObs) window.__moreObs.disconnect();
             $('results-meta').textContent = list.length ? `${list.length} ${t.hubsAvailable}` : '';
             updNet();
             lastList = list; if (viewMode === 'map') drawMap();
@@ -1403,7 +1406,6 @@
                 </article>`;
             };
             const PAGE = 20; let shown = 0;
-            if (window.__moreObs) window.__moreObs.disconnect();
             const more = () => {
                 const old = document.getElementById('hub-more'); if (old) old.remove();
                 const chunk = list.slice(shown, shown + PAGE); shown += chunk.length;
@@ -1521,7 +1523,7 @@
             return ic;
         }
         function popupHtml(h) {
-            return `<b>${escHtml(h.name)}</b><br>${T().hubId} ${h.id} &middot; ${escHtml(h.city)}<div style="height:.5rem"></div><a href="${escHtml(dirUrl(h))}" target="_blank" rel="noopener">${T().mapBtn}</a>`;
+            return `<b>${escHtml(unEsc(h.name))}</b><br>${T().hubId} ${h.id} &middot; ${escHtml(unEsc(h.city))}<div style="height:.5rem"></div><a href="${escHtml(dirUrl(h))}" target="_blank" rel="noopener">${T().mapBtn}</a>`;
         }
         // Fast map: all hubs are cheap canvas dots; the detailed cabinet is a DOM marker only for the few hubs
         // nearest the screen centre when zoomed in. Popups are built lazily on click.
@@ -1709,6 +1711,7 @@
   const GOVS = { get Erbil() { return A('gErbil'); }, get Duhok() { return A('gDuhok'); }, get Suli() { return A('gSuli'); } };
   const STATUSES = ['Active', 'Pending', 'Deployed', 'Not-Deployed'];
   const esc = (x) => String(x == null ? '' : x).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const unesc = (x) => String(x == null ? '' : x).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
   const vals = (o) => !o ? [] : Array.isArray(o) ? o.filter(Boolean) : Object.values(o);
   const ls = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }, del(k) { try { localStorage.removeItem(k); } catch (e) {} } };
 
@@ -1952,9 +1955,9 @@
   function banksView() {
     const e = editing && editing.type === 'bank' ? editing.data : null;
     const form = `<div class="card"><b>${e ? A('editBank') + ' ' + e.code : A('addBank')}</b><div class="msg" id="adm-err" style="display:none"></div>
-      <div class="g2">${f('b-code', A('bankCode'), e ? e.code : '', e ? 'disabled' : '')}${f('b-name', A('bankName'), e ? (BANK_NAMES[e.code] || '') : '')}</div>
-      <label>${A('phones')}</label><textarea id="b-ph" ${NOAUTO}>${esc(e ? e.phones.map(p => p.t).join('\n') : '')}</textarea>
-      <label>${A('emails')}</label><textarea id="b-em" ${NOAUTO}>${esc(e ? e.emails.join('\n') : '')}</textarea>
+      <div class="g2">${f('b-code', A('bankCode'), e ? e.code : '', e ? 'disabled' : '')}${f('b-name', A('bankName'), e ? unesc(BANK_NAMES[e.code] || '') : '')}</div>
+      <label>${A('phones')}</label><textarea id="b-ph" ${NOAUTO}>${esc(e ? e.phones.map(p => unesc(p.t)).join('\n') : '')}</textarea>
+      <label>${A('emails')}</label><textarea id="b-em" ${NOAUTO}>${esc(e ? e.emails.map(unesc).join('\n') : '')}</textarea>
       ${f('b-map', A('mapLink'), e && e.map !== '#' ? e.map : '')}
       <div class="row"><button class="btn g" onclick="admCancel()">${A('clear')}</button><button class="btn" onclick="admSaveBank()">${A('save')}</button></div></div>`;
     const list = BANK_INFO.map(b => `<div class="card"><div class="row"><div><b>${BANK_NAMES[b.code] || b.code}</b> <small>${b.code}</small><br><small dir="ltr">${b.phones.map(p => p.t).join(' · ')}</small></div><div style="display:flex;gap:.3rem"><button class="btn g" onclick="admEditBank('${b.code}')">✎</button><button class="btn d" onclick="admDelBank('${b.code}')">🗑</button></div></div></div>`).join('');
@@ -1988,7 +1991,7 @@
     const hubs = {}, banks = {};
     hubsData.forEach(h => { const { id, ...r } = h; hubs[id] = { ...r, name: un(r.name), city: un(r.city), loc: un(r.loc) }; });
     BASE_HUBS.forEach(h => { if (!hubs[h.id]) hubs[h.id] = { deleted: true }; });
-    BANK_INFO.forEach(b => { banks[b.code] = { name: BANK_NAMES[b.code] || b.code, phones: b.phones.map(p => p.t), emails: b.emails, map: b.map === '#' ? '' : b.map }; });
+    BANK_INFO.forEach(b => { banks[b.code] = { name: unesc(BANK_NAMES[b.code] || b.code), phones: b.phones.map(p => unesc(p.t)), emails: b.emails.map(unesc), map: b.map === '#' ? '' : unesc(b.map) }; });
     BASE_INFO.forEach(b => { if (!banks[b.code]) banks[b.code] = { deleted: true }; });
     const blob = new Blob([JSON.stringify({ v: 1, t: new Date().toISOString(), hubs, banks })], { type: 'application/json' });
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'atm-hubs-backup-' + new Date().toISOString().slice(0, 10) + '.json';
@@ -2067,7 +2070,7 @@ el.addEventListener('click',function(){var now=Date.now();n=(now-t<1500)?n+1:1;t
             try{
                 if(k==='set'){ if(!settingsOpen)openSettings(); }
                 else{
-                    if(settingsOpen)hideSettings();
+                    if(settingsOpen){ var hs=history.state||{}; if(hs.settings){ try{ history.go(hs.bankinfo?-2:-1); }catch(e){ try{hideBankInfo();}catch(_){} hideSettings(); } } else { try{hideBankInfo();}catch(_){} hideSettings(); } }
                     if(k==='map')setView('map'); else{ setView('list'); window.scrollTo({top:0,behavior:'smooth'}); }
                 }
             }catch(e){}
