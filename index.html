@@ -140,7 +140,7 @@
         .btn-primary:hover { background:var(--brand-hi); } .btn-primary:active { transform:scale(.98); }
 
         /* ===== 3D hubs ===== */
-        html { overflow-x:hidden; overscroll-behavior-x:none; touch-action:pan-y; } body { overflow-x:clip; touch-action:pan-y; } #hubs-container { touch-action:pan-y; } html, body { width:100%; max-width:100%; overscroll-behavior-x:none; }
+        html { overflow-x:hidden; overscroll-behavior-x:none; touch-action:pan-y; } body { overflow-x:clip; touch-action:pan-y; } #hubs-container { touch-action:pan-y; } html, body { width:100%; max-width:100%; margin:0; padding-inline:0; overscroll-behavior-x:none; }
         .hub-card { position:relative; display:grid; grid-template-columns:62px 1fr; gap:.9rem; padding:1rem; border-radius:18px; border:1px solid var(--line); background:linear-gradient(150deg,color-mix(in srgb,var(--card) 88%,#fff),var(--card) 45%,color-mix(in srgb,var(--card) 86%,#000)); box-shadow:inset 0 1px 0 rgba(255,255,255,.1),inset 0 -2px 0 rgba(0,0,0,.22),0 5px 0 color-mix(in srgb,var(--card) 62%,#000),0 16px 24px -8px rgba(0,0,0,.65); }
         html[data-theme="light"] .hub-card { box-shadow:inset 0 1px 0 #fff,inset 0 -2px 0 rgba(0,0,0,.05),0 5px 0 #d6d2ce,0 16px 24px -10px rgba(40,30,20,.28); }
         .hub-card::before { display:none; content:''; position:absolute; inset:0; border-radius:inherit; pointer-events:none; background:radial-gradient(120% 90% at var(--mx,18%) 0,rgba(255,255,255,.1),transparent 55%); }
@@ -2068,7 +2068,7 @@ el.addEventListener('click',function(){var now=Date.now();n=(now-t<1500)?n+1:1;t
         }
         window.tbGo=function(k){
             try{
-                if(k==='set'){ if(!settingsOpen)openSettings(); }
+                if(k==='set'){ if(!settingsOpen)openSettings(); else { try{ if(bankInfoOpen)closeBankInfo(); }catch(e){} } }
                 else{
                     if(settingsOpen){ var hs=history.state||{}; if(hs.settings){ try{ history.go(hs.bankinfo?-2:-1); }catch(e){ try{hideBankInfo();}catch(_){} hideSettings(); } } else { try{hideBankInfo();}catch(_){} hideSettings(); } }
                     if(k==='map')setView('map'); else{ setView('list'); window.scrollTo({top:0,behavior:'smooth'}); }
